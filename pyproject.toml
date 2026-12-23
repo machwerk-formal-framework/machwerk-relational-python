@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "machwerk-relational"
+version = "0.1.0"
+description = "Finite relational model analysis, exact ratio closure and structural identifiability"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Stefan Schwarz"}]
+keywords = ["relational mathematics", "TRD", "identifiability", "inverse problems", "model comparison", "experimental design"]
+dependencies = []
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/machwerk-formal-framework/machwerk-relational-python"
+Monograph = "https://doi.org/10.5281/zenodo.25557750"
+"Formal core" = "https://github.com/machwerk-formal-framework/machwerk-relational-physics/releases/tag/v2.0.0"
+
+[project.scripts]
+machwerk = "machwerk_relational.__main__:main"
+
+[tool.setuptools]
+packages = ["machwerk_relational"]

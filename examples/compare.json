@@ -1,0 +1,11 @@
+{
+  "predictions": {
+    "coherent": {"error_n1": "1/4", "error_n2": "3/4"},
+    "stochastic": {"error_n1": "1/4", "error_n2": "3/8"},
+    "single_gate_only": {"error_n1": "1/4"}
+  },
+  "observations": {
+    "error_n1": ["24/100", "26/100"],
+    "error_n2": ["74/100", "76/100"]
+  }
+}

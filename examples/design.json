@@ -1,0 +1,8 @@
+{
+  "source": ["coherent+", "coherent-", "stochastic"],
+  "channels": {
+    "X1": {"coherent+": "1/2", "coherent-": "1/2", "stochastic": "1/2"},
+    "X2": {"coherent+": "-1/2", "coherent-": "-1/2", "stochastic": "1/4"},
+    "Y1_sign": {"coherent+": "+", "coherent-": "-", "stochastic": "0"}
+  }
+}

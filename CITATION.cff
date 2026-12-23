@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the second-edition monograph."
+title: "MACHWERK Relational Python"
+type: software
+authors:
+  - family-names: Schwarz
+    given-names: Stefan
+    orcid: "https://orcid.org/0009-0002-2093-8525"
+version: 0.1.0
+date-released: 2026-12-23
+repository-code: "https://github.com/machwerk-formal-framework/machwerk-relational-python"
+license: MIT
+preferred-citation:
+  type: book
+  title: "MACHWERK: Formale Bedingungen physikalischer Beschreibbarkeit und Three-Reaction Dynamics"
+  authors:
+    - family-names: Schwarz
+      given-names: Stefan
+      orcid: "https://orcid.org/0009-0002-2093-8525"
+  edition: "2"
+  year: 2026
+  doi: "10.5281/zenodo.25557750"

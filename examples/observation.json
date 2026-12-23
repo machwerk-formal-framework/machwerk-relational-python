@@ -1,0 +1,8 @@
+{
+  "source": ["2D", "3D-", "3D0", "3D+", "ref", "cal"],
+  "observation": {"3D-": "xy", "3D0": "xy", "3D+": "xy", "ref": "ref", "cal": "cal"},
+  "nonnegative_evaluation": {"3D-": 1, "3D0": 0, "3D+": 1},
+  "signed_evaluation": {"3D-": -1, "3D0": 0, "3D+": 1},
+  "successors": {"3D-": ["3D0"], "3D0": ["3D+"]},
+  "operations": {"advance": {"ref": "ref", "cal": "3D0"}}
+}
