@@ -20,3 +20,18 @@ preferred-citation:
   edition: "2"
   year: 2026
   doi: "10.5281/zenodo.25557750"
+references:
+  - type: book
+    title: "MACHWERK: Formale Bedingungen physikalischer Beschreibbarkeit und Three-Reaction Dynamics"
+    authors:
+      - family-names: Schwarz
+        given-names: Stefan
+        orcid: "https://orcid.org/0009-0002-2093-8525"
+    year: 2026
+    edition: '2'
+    publisher:
+      name: Independently published
+    format: Hardcover
+    isbn: "979-8-1563-2007-3"
+    url: "https://www.amazon.de/dp/B0HXLKZNP7"
+    notes: "Print edition, 458 pages. Cite the digital edition by its Zenodo DOI when using the open-access PDF."
