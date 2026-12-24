@@ -4,9 +4,11 @@
 
 [Monograph (2nd edition)](https://doi.org/10.5281/zenodo.25557750) · [Formal Core v2.0.0](https://github.com/machwerk-formal-framework/machwerk-relational-physics/releases/tag/v2.0.0) · [Quantum Gate Analysis](https://github.com/machwerk-formal-framework/machwerk-quantum-gate-analysis) · [Newton Lab](https://github.com/machwerk-formal-framework/machwerk-relational-lab-newton) · [MIT License](LICENSE)
 
+**Hardcover (second expanded edition):** 458 pages · ISBN 979-8-1563-2007-3 · [Amazon](https://www.amazon.de/dp/B0HXLKZNP7)
+
 When do different models make the same observation? Which quantity remains identifiable when the underlying state is ambiguous? What additional comparison can distinguish competing models? Where does relational closure fail?
 
-This dependency-free Python package implements finite, constructive diagnostics from the mathematically revised second edition of MACHWERK by Stefan Schwarz (2026). It provides a reusable library, rather than a physics-specific simulation: use it on an explicitly specified candidate set, measurement interface, comparison network or system of partial operations.
+This dependency-free Python package implements finite, constructive diagnostics from the expanded second edition of MACHWERK by Stefan Schwarz (2026). It provides a reusable library, rather than a physics-specific simulation: use it on an explicitly specified candidate set, measurement interface, comparison network or system of partial operations.
 
 ## Install and run
 
